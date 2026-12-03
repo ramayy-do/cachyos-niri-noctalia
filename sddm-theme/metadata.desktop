@@ -1,0 +1,29 @@
+[SddmGreeterTheme]
+Name=sddm-astronaut-theme
+Description=sddm-astronaut-theme
+Author=keyitdev
+Website=https://github.com/Keyitdev/sddm-astronaut-theme
+License=GPL-3.0-or-later
+Type=sddm-theme
+Version=1.4
+
+#Pilihan tema sddm:
+#astronaut.conf (bawaan utama)
+#black_hole.conf
+#cyberpunk.conf
+#hyprland_kath.conf
+#jake_the_dog.conf
+#japanese_aesthetic.conf
+#pixel_sakura.conf & pixel_sakura_static.conf
+#post-apocalyptic_hacker.conf
+#purple_leaves.conf
+
+#ganti ConfigFIle untuk ganti tema:
+ConfigFile=Themes/japanese_aesthetic.conf
+
+Screenshot=Previews/astronaut.png
+MainScript=Main.qml
+TranslationsDirectory=translations
+Theme-Id=sddm-astronaut-theme
+Theme-API=2.0
+QtVersion=6
