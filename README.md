@@ -18,9 +18,9 @@ Konfigurasi ini dirancang dengan estetika monokrom minimalis dan **dioptimalkan 
 
 **Niri Scrollable Tiling**|**Noctalia Media Center**
 |:--:|:--:|
-![niri-tiling](./assets/niri-tiling.jpg)|![noctalia-media](./assets/noctalia-media.png)
+![niri-tiling](./assets/niri-tiling.jpeg)|![noctalia-media](./assets/noctalia-media.png)
 **SDDM Login Screen (Japanese Aesthetic)**|**Clean Monochrome Desktop**
-![sddm-login](./assets/sddm-login.jpg)|![desktop-clean](./assets/desktop-clean.png)
+![sddm-login](./assets/sddm-login.jpeg)|![desktop-clean](./assets/desktop-clean.png)
 
 </details>
 
